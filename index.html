@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 19 Service Booking Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navBar">
+                <h1>Logo</h1>
+                <ul class="nav-links">
+                    <li class="link"><a href="">Home</a></li>
+                    <li class="link"><a href="">Services</a></li>
+                    <li class="link"><a href="">Contact Us</a></li>
+                    <li class="link"><a href="">About Us</a></li>
+                </ul>
+                <div class="profile">
+                    <button type="button" class="user-button">Username</button>
+                    <div class="exit-icon">[&rarr;</div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+            <div class="hero">
+                <div class="left">
+                    <div class="left-top">
+                        <h2>Added Items</h2>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>S.No</th>
+                                    <th>Service Name</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-body">
+                                <tr>
+                                    <td id="table-serial-number"></td>
+                                    <td id="table-service-name"></td>
+                                    <td id="table-service-price"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="cart-body">
+                            <div class="ilogo">&#9432;</div>
+                            <h4>No Items Added</h4>
+                            <p>Add items to the cart from the service bar</p>
+                        </div>
+                        <hr>
+                        <div class="cart-bottom">
+                            <h3>Total Amount</h3>
+                            <div class="cart-amount">&#x20B9; <span id="total-amount">0</span></div>
+                        </div>
+                    </div>
+                    <div class="left-bottom">
+                        <form action="">
+                            <h3>Book Now</h3>
+                            <div class="form-container">
+                                <div class="field">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" name="fullname" placeholder="Enter Full Name">
+                                </div>
+                                <div class="fields">
+                                    <div class="field">
+                                        <label for="email">Email ID</label>
+                                        <input type="email" id="email" name="email" placeholder="Enter Email">
+                                    </div>
+                                    <div class="field">
+                                        <label for="number">Phone Number</label>
+                                        <input type="tel" id="number" placeholder="Enter Phone Number" maxlength="10">
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="book-now-button">Book Now</button>
+                            <p class="left-last-red" >ⓘ Add the items to the cart and book now</p>
+                            <p class="left-last-green">ⓘ Thank you for contacting, we will get bach to you soon</p>
+                        </form>
+                    </div>
+                </div>
+                <div class="right">
+                    <div class="right-top">
+                        <h1>Browse Our Services</h1>
+                        <p>Click on the add to cart button to add the services to your cart or press skip</p>
+                    </div>
+                    <hr>
+                    <div class="image-container">
+                        <img id="image" src="./Images/Dry Cleaning.jpg" alt="Laundry Image" width="200px" height="200px">
+                    </div>
+                    <div class="item-price">
+                        <div class="item-name"><h2>Dry Cleaning</h2></div>
+                        <div class="price"><h2>&#x20B9; <span id="price-amount">200</span>.00</h2></div>
+                    </div>
+                    <div class="right-buttons">
+                        <button type="button" class="skip-button">Skip Item &#8854;</button>
+                        <button type="button" class="add-button">Add Item &#8853;</button>
+                    </div>
+                    <hr>
+                    <p class="last">ⓘ Add the items to the cart and book now</p>
+                </div>
+            </div>
+    </main>
+
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
